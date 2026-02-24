@@ -83,9 +83,10 @@
 /* About */
 
 #about {
-    min-height: 80vh;
+    height: 100vh;
+    /* overflow: hidden; */
+    scrollbar-width: none;
     background-color: black;
-    padding: 60px 0;
 }
 
 .mail {
